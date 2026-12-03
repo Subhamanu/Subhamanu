@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Subhashree 👋
 
-<!--
-**Subhamanu/Subhamanu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst** | Power BI · DAX · Excel · SQL · Python
 
-Here are some ideas to get you started:
+I turn raw data into clear answers that help people make decisions. I recently completed the **Mission Ready NZ Data Analyst course**, where I worked through six real-world style projects, from cleaning messy spreadsheets to writing SQL and building Power BI dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 New Zealand · 💼 Open to data analyst roles · 🔗 [LinkedIn](https://www.linkedin.com/in/subhashree-chandrakasan-54aa3912b)
+
+## What I work with
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346)
+![SQL](https://img.shields.io/badge/SQL-MySQL-4479A1?logo=mysql&logoColor=white)
+
+## Featured work
+
+**[Data Analyst Portfolio: Mission Ready NZ](https://github.com/Subhamanu/mission-ready-nz-data-analyst-portfolio)**
+
+- 🎮 **Gaming revenue analysis (SQL):** Found that one game earned nearly four times the next, that Action is the top genre, and that the $15-$24 price band beats $35+. Also flagged data-quality issues for the dataset owner.
+- 📊 **Sales dashboard (Power BI):** An interactive dashboard with DAX measures, comparing a primary dataset against a secondary Amazon dataset.
+- 🛒 **Supermarket sales (Excel):** Compared member and normal customer buying patterns across six product lines and estimated profit from gross margins.
+- ✈️ **Airline social media engagement (Power Query):** Analysed about 27,000 posts to find peak posting times and the most influential content.
+- 💼 **Job listings (SQL):** Queried a data science jobs dataset, finding Data Analysts average about 110K USD versus about 157K for Data Scientists.
+
+## How I work
+- **Start with the question.** Every analysis begins with the business problem, not the tool.
+- **Check the data.** I clean it first and flag anything that looks wrong, instead of reporting it as fact.
+- **Finish with a recommendation.** Findings, limitations and next steps, written for a business audience.
+
+## Let's connect
+I'm looking for my next data analyst role in New Zealand. Message me on [LinkedIn](https://www.linkedin.com/in/subhashree-chandrakasan-54aa3912b).
